@@ -1,16 +1,15 @@
-# Hi, I'm Leon 👋
+# Leon Markacz
 
-Senior software engineer in Nuremberg, Germany, building backend systems and practical developer tools.
+Senior Software Engineer in Nuremberg, Bavaria. For a decade I've designed and operated distributed backends, cloud platforms, and applied AI systems.
 
-- **Core stack:** TypeScript, Node.js, ExpressJS, Angular, and SQL
-- **Currently:** learning Rust by shipping small native tools
+- **Focus:** Applied AI (MCP, A2A), software architecture, distributed TypeScript/Node.js backends, Kubernetes, AWS
+- **Data & observability:** PostgreSQL, Redis, OpenTelemetry, Prometheus, Grafana
 - **Outside software:** 3D printing
-- **Open source:** open to focused collaborations
 
 ## Featured work
 
-### [Steamy](https://github.com/leonmarkacz/steamy)
+### [steamy](https://github.com/leonmarkacz/steamy)
 
-A lightweight macOS menu-bar app written in Rust. It uses macOS's built-in `caffeinate` command to keep the display and system awake without polling.
+Lightweight Rust macOS menu-bar utility wrapping `caffeinate` to keep the display or Mac awake without polling.
 
-[Website](https://markacz.eu/) · [LinkedIn](https://linkedin.com/in/leonmarkacz)
+[markacz.eu](https://markacz.eu/) · [LinkedIn](https://www.linkedin.com/in/leonmarkacz)
